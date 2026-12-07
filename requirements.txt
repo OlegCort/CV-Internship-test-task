@@ -1,0 +1,5 @@
+numpy==2.5.5
+opencv-python==5.1.0.95
+sahi==0.14.2
+torch==2.15.0
+ultralytics==8.4.227

@@ -1,0 +1,9 @@
+split,clip,frames,yolo_kept,yolo_fixed,yolo_removed,prop_accepted,prop_fixed,prop_rejected,added,final_boxes
+eval,eval_city_highway_13722965,306,318,177,5,7,9,0,356,867
+eval,eval_cloverleaf_4167183,50,0,0,0,42,358,5,127,527
+eval,ALL,356,318,177,5,49,367,5,483,1394
+train,train_A_highway_interchange_8968356,18,203,10,6,474,84,33,16,787
+train,train_B_rural_highway_5382494,1,7,0,1,1,0,0,2,10
+train,train_C_simple_highway_8457857,2,17,4,8,0,0,0,0,21
+train,train_D_urban_intersection_3405804,8,140,45,25,62,40,267,293,580
+train,ALL,29,367,59,40,537,124,300,311,1398
